@@ -1,4 +1,4 @@
-# Interactive Dashboard
+# Web Dashboard
 
 To explore the QNB Banking Analytics Interactive Dashboard:
 
